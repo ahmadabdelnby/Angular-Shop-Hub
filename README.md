@@ -2,12 +2,12 @@
 
 <div align="center">
 
-![Angular](https://img.shields.io/badge/Angular-19-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-20-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-7-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 
-A professional, full-featured e-commerce web application built with Angular 19 and Tailwind CSS.
+A professional, full-featured e-commerce web application built with Angular 20 and Tailwind CSS.
 
 [Live Demo](#) • [Report Bug](#) • [Request Feature](#)
 
@@ -31,7 +31,7 @@ A professional, full-featured e-commerce web application built with Angular 19 a
 
 ## 🎯 About
 
-**ShopHub** is a modern, responsive e-commerce platform that provides a seamless shopping experience. Built with Angular 19's standalone components architecture and styled with Tailwind CSS, it features a professional navy and gray color scheme with smooth animations and transitions.
+**ShopHub** is a modern, responsive e-commerce platform that provides a seamless shopping experience. Built with Angular 20's standalone components architecture and styled with Tailwind CSS, it features a professional navy and gray color scheme with smooth animations and transitions.
 
 The application integrates with the [DummyJSON API](https://dummyjson.com) to fetch real product data and implements a complete shopping flow from browsing to checkout.
 
@@ -72,8 +72,8 @@ The application integrates with the [DummyJSON API](https://dummyjson.com) to fe
 ## 🛠️ Tech Stack
 
 ### Frontend Framework
-- **Angular 19** - Latest version with standalone components
-- **TypeScript 5.7** - Type-safe development
+- **Angular 20** - Latest version with standalone components
+- **TypeScript 5.9** - Type-safe development
 - **RxJS 7** - Reactive programming with Observables
 
 ### Styling
@@ -98,7 +98,7 @@ The application integrates with the [DummyJSON API](https://dummyjson.com) to fe
 Make sure you have the following installed:
 - **Node.js** (v18 or higher)
 - **npm** (v9 or higher)
-- **Angular CLI** (v19 or higher)
+- **Angular CLI** (v20 or higher)
 
 ```bash
 npm install -g @angular/cli
